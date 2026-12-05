@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["Lidar-scannerModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.lidarscanner.Lidar-scannerModule"]
+  }
+}
